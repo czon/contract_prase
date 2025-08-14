@@ -1,0 +1,12 @@
+# 虚拟环境
+venv/
+env/
+.env
+
+# 缓存文件
+__pycache__/
+*.pyc
+*.pyo
+
+# 编辑器配置
+.vscode/
